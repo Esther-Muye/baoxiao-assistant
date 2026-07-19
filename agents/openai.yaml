@@ -1,0 +1,4 @@
+interface:
+  display_name: "报销助手"
+  short_description: "识别、汇总并安全整理报销凭证"
+  default_prompt: "使用 $reimbursement-assistant 整理这批报销材料，并在原路径重命名凭证。"
